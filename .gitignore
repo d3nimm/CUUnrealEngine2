@@ -1,0 +1,47 @@
+# Unreal Engine (Blueprints)
+Binaries/
+Build/
+Intermediate/
+Saved/
+DerivedDataCache/
+*.cache
+*.ubt*.manifest
+*.modules
+*.version
+*.response
+
+# Archivos de proyecto (Windows)
+*.sln
+*.sln.DotSettings.user
+*.suo
+*.user
+*.opensdf
+*.sdf
+*.VC.db
+*.vcxproj
+*.vcxproj.filters
+*.csproj
+*.target
+
+# Carpetas de IDE (Visual Studio / VS Code)
+.vs/
+.vscode/
+*.swp
+*.swo
+
+# Windows (archivos del sistema)
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Logs y temporales
+*.log
+*.old
+*.tmp
+*.temp
+*.backup
+*.bak
+
+# Contenido temporal de Unreal
+Content/Temp/
+Content/Debug/
